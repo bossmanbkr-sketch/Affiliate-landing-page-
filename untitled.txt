@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exclusive Offer</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: #f7f7f7;
+    }
+
+    .container {
+        max-width: 420px;
+        margin: auto;
+        background: #ffffff;
+        margin-top: 30px;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .header {
+        font-size: 26px;
+        font-weight: bold;
+        color: #222;
+        margin-bottom: 10px;
+    }
+
+    .sub {
+        font-size: 15px;
+        color: #555;
+        margin-bottom: 20px;
+    }
+
+    .btn {
+        background: #0A84FF;
+        color: white;
+        padding: 15px 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        display: block;
+        margin-top: 20px;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .btn:hover {
+        background: #006fe0;
+    }
+
+    .footer {
+        font-size: 12px;
+        color: #888;
+        margin-top: 25px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="header"> Special Offer Just For You!</div>
+    <div class="sub">Click the button below to continue and unlock the exclusive deal.</div>
+
+    <a class="btn" href="https://dbfhfhi.trackflirting.com/s/a69046d86d757" target="_blank">
+        Continue
+    </a>
+
+    <div class="footer">Offer available for a limited time.</div>
+</div>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exclusive Offer</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: #f7f7f7;
+    }
+
+    .container {
+        max-width: 420px;
+        margin: auto;
+        background: #ffffff;
+        margin-top: 30px;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .header {
+        font-size: 26px;
+        font-weight: bold;
+        color: #222;
+        margin-bottom: 10px;
+    }
+
+    .sub {
+        font-size: 15px;
+        color: #555;
+        margin-bottom: 20px;
+    }
+
+    .btn {
+        background: #0A84FF;
+        color: white;
+        padding: 15px 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        display: block;
+        margin-top: 20px;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    .btn:hover {
+        background: #006fe0;
+    }
+
+    .footer {
+        font-size: 12px;
+        color: #888;
+        margin-top: 25px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="header"> Special Offer Just For You!</div>
+    <div class="sub">Click the button below to continue and unlock the exclusive deal.</div>
+
+    <a class="btn" href="https://dbfhfhi.trackflirting.com/s/a69046d86d757" target="_blank">
+        Continue
+    </a>
+
+    <div class="footer">Offer available for a limited time.</div>
+</div>
+
+</body>
+</html>
